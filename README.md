@@ -4,6 +4,8 @@
 
 Flash Transfer is a free, native macOS app for working with files on your servers. Browse, transfer, and edit them in a clean two-pane window, with no accounts, no tracking, and no ads.
 
+Support: questions or problems? Email appocalypto.apps@gmail.com.
+
 [Download on the Mac App Store](#) · [Website](#) · [Privacy Policy](https://github.com/appocalypto/FlashTransfer/blob/main/privacy-policy.md)
 
 ---
