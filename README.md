@@ -1,6 +1,6 @@
 # ⚡ Flash Transfer
 
-**Fast, simple SFTP for your Mac.**
+**Fast, simple SFTP client for your Mac.**
 
 Flash Transfer is a free, native macOS app for working with files on your servers. Browse, transfer, and edit them in a clean two-pane window, with no accounts, no tracking, and no ads.
 
@@ -52,7 +52,7 @@ Full open-source acknowledgements are available in the app under **Legal → Ack
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](#) or email [your email].
+Found a bug or have an idea? [Open an issue](https://github.com/appocalypto/FlashTransfer/issues).
 
 ## License
 
