@@ -50,6 +50,10 @@ Flash Transfer connects only to the servers you choose. Nothing you do is ever s
 
 Full open-source acknowledgements are available in the app under **Legal → Acknowledgements**.
 
+## Terms of Use
+
+Flash Transfer is free to use and provided "as is", without warranty. You're responsible for your own servers, files, and backups, and should only connect to servers you're authorized to access. Note that files deleted on a server are deleted permanently. The full [Terms of Use](#) are available on our website and in the app under **Legal → Terms of Use**.
+
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/appocalypto/FlashTransfer/issues).
