@@ -6,7 +6,7 @@ Flash Transfer is a free, native macOS app for working with files on your server
 
 Support: questions or problems? Email appocalypto.apps@gmail.com.
 
-[Download on the Mac App Store](#) · [Website](#) · [Privacy Policy](https://github.com/appocalypto/FlashTransfer/blob/main/privacy-policy.md)
+[Privacy Policy](https://github.com/appocalypto/FlashTransfer/blob/main/privacy-policy.md)
 
 ---
 
