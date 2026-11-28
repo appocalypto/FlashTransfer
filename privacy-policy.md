@@ -2,7 +2,7 @@ FLASH TRANSFER – PRIVACY POLICY
 
 Effective November 28, 2026
 
-This Privacy Policy explains how Flash Transfer ("the app"), made by [YOUR NAME / TEAM NAME], handles your information. In short: the app does not collect, store, or share any of your personal data with us.
+This Privacy Policy explains how Flash Transfer ("the app"), made by Appocalypto, handles your information. In short: the app does not collect, store, or share any of your personal data with us.
 
 
 WHAT WE COLLECT
