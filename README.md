@@ -55,5 +55,4 @@ Full open-source acknowledgements are available in the app under **Legal → Ack
 Found a bug or have an idea? [Open an issue](https://github.com/appocalypto/FlashTransfer/issues).
 
 ## License
-
-[Your license or "All rights reserved."]
+©️ 2026 Appocalypto. All rights reserved.
